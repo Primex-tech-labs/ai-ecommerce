@@ -3,8 +3,9 @@ import { notFound } from "next/navigation";
 import { AddToCartButton } from "@/components/AddToCartButton";
 import { catalog } from "@/lib/catalog";
 
-export default async function ProductPage({ params }: { params: { slug: string } }) {
-  const product = await catalog.getBySlug(params.slug);
+export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const product = await catalog.getBySlug(slug);
   if (!product) notFound();
 
   return (

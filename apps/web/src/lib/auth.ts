@@ -37,13 +37,13 @@ export async function startSession(
 
 export async function getSessionUser(): Promise<AuthUser | null> {
   if (!authEnabled()) return null;
-  const id = cookies().get(SESSION_COOKIE)?.value;
+  const id = (await cookies()).get(SESSION_COOKIE)?.value;
   if (!id) return null;
   return findSessionUser(id);
 }
 
 export async function currentSessionId(): Promise<string | null> {
-  return cookies().get(SESSION_COOKIE)?.value ?? null;
+  return (await cookies()).get(SESSION_COOKIE)?.value ?? null;
 }
 
 export async function revokeCurrentSession(): Promise<void> {
