@@ -31,8 +31,9 @@ function hashRows(order: {
 export default async function OrderDetailPage({
   params,
 }: {
-  params: { orderId: string };
+  params: Promise<{ orderId: string }>;
 }) {
+  const { orderId } = await params;
   const requiresAuth = authEnabled();
   const user = requiresAuth ? await getSessionUser() : null;
   if (requiresAuth && !user) {
@@ -40,8 +41,8 @@ export default async function OrderDetailPage({
   }
 
   const order = user
-    ? await getOrderForOwner(params.orderId, user.id)
-    : await getOrder(params.orderId);
+    ? await getOrderForOwner(orderId, user.id)
+    : await getOrder(orderId);
   if (!order) {
     notFound();
   }
