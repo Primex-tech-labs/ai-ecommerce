@@ -6,9 +6,10 @@ import { getStellarConfig } from "@/lib/stellar";
 
 export async function POST(
   request: Request,
-  { params }: { params: { orderId: string } },
+  { params }: { params: Promise<{ orderId: string }> },
 ) {
-  const order = await getOrder(params.orderId);
+  const { orderId } = await params;
+  const order = await getOrder(orderId);
   if (!order) {
     return NextResponse.json({ error: "order not found" }, { status: 404 });
   }

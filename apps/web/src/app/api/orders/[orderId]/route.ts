@@ -4,8 +4,9 @@ import { getOrder, getOrderForOwner } from "@/lib/orders-server";
 
 export async function GET(
   _request: Request,
-  { params }: { params: { orderId: string } },
+  { params }: { params: Promise<{ orderId: string }> },
 ) {
+  const { orderId } = await params;
   const requiresAuth = authEnabled();
   const user = requiresAuth ? await getSessionUser() : null;
   if (requiresAuth && !user) {
@@ -15,8 +16,8 @@ export async function GET(
   // Owner-scoped: a signed-in user only sees their own order; a missing or
   // foreign order both return 404 so existence is not leaked.
   const order = user
-    ? await getOrderForOwner(params.orderId, user.id)
-    : await getOrder(params.orderId);
+    ? await getOrderForOwner(orderId, user.id)
+    : await getOrder(orderId);
 
   if (!order) {
     return NextResponse.json({ error: "order not found" }, { status: 404 });
