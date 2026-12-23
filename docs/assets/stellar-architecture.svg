@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="Architecture diagram linking apps/web, contracts/escrow, packages/stellar, and apps/indexer">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0969da" />
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; rx: 10; }
+      .box-blue { fill: #eef6ff; stroke: #54aeff; stroke-width: 1.5; rx: 10; }
+      .box-green { fill: #effaf3; stroke: #4ac26b; stroke-width: 1.5; rx: 10; }
+      .box-amber { fill: #fff8e6; stroke: #d4a72c; stroke-width: 1.5; rx: 10; }
+      .title { fill: #1f2328; font: 600 15px Segoe UI, Helvetica, Arial, sans-serif; }
+      .sub { fill: #57606a; font: 12px Segoe UI, Helvetica, Arial, sans-serif; }
+      .label { fill: #0969da; font: 600 11px Segoe UI, Helvetica, Arial, sans-serif; }
+      .label-gray { fill: #57606a; font: 11px Segoe UI, Helvetica, Arial, sans-serif; }
+      .line { stroke: #57606a; stroke-width: 1.6; fill: none; marker-end: url(#arrow); }
+      .line-blue { stroke: #0969da; stroke-width: 1.6; fill: none; marker-end: url(#arrow-blue); }
+      .caption { fill: #57606a; font: 12px Segoe UI, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect class="bg" width="960" height="440" rx="12" />
+
+  <text class="title" x="24" y="34">Stellar settlement architecture</text>
+  <text class="caption" x="24" y="54">Storefront builds and submits transactions through the shared SDK; the indexer feeds order state back.</text>
+
+  <!-- apps/web -->
+  <rect class="box-blue" x="24" y="86" width="240" height="128" />
+  <text class="title" x="44" y="116">apps/web</text>
+  <text class="sub" x="44" y="140">Next.js storefront</text>
+  <text class="sub" x="44" y="160">Wallet connect + Stellar checkout</text>
+  <text class="sub" x="44" y="180">/api/payments/stellar/* routes</text>
+  <text class="sub" x="44" y="200">/orders release &amp; refund</text>
+
+  <!-- packages/stellar -->
+  <rect class="box" x="360" y="86" width="220" height="128" />
+  <text class="title" x="380" y="116">packages/stellar</text>
+  <text class="sub" x="380" y="140">@repo/stellar SDK</text>
+  <text class="sub" x="380" y="160">config · escrow · payments</text>
+  <text class="sub" x="380" y="180">events · transaction builders</text>
+
+  <!-- contracts/escrow -->
+  <rect class="box-amber" x="676" y="86" width="260" height="128" />
+  <text class="title" x="696" y="116">contracts/escrow</text>
+  <text class="sub" x="696" y="140">Soroban escrow contract (Rust)</text>
+  <text class="sub" x="696" y="160">create → fund → release / refund</text>
+  <text class="sub" x="696" y="180">buyer / seller / arbiter auth</text>
+  <text class="sub" x="696" y="200">emits lifecycle events</text>
+
+  <!-- Arrow web -> sdk -->
+  <line class="line-blue" x1="264" y1="136" x2="358" y2="136" />
+  <text class="label" x="268" y="126">build / simulate</text>
+
+  <!-- Arrow sdk -> contract -->
+  <line class="line-blue" x1="580" y1="136" x2="674" y2="136" />
+  <text class="label" x="596" y="126">invoke XDR</text>
+
+  <!-- apps/indexer -->
+  <rect class="box-green" x="360" y="286" width="220" height="104" />
+  <text class="title" x="380" y="316">apps/indexer</text>
+  <text class="sub" x="380" y="340">Polls escrow events</text>
+  <text class="sub" x="380" y="360">Decodes + signs webhook</text>
+
+  <!-- Order store -->
+  <rect class="box" x="676" y="286" width="260" height="104" />
+  <text class="title" x="696" y="316">Order store</text>
+  <text class="sub" x="696" y="340">POST /api/orders (HMAC verified)</text>
+  <text class="sub" x="696" y="360">JSON / PostgreSQL → /orders page</text>
+
+  <!-- Contract events -> indexer (down from contract) -->
+  <path class="line" d="M 806 214 L 806 250 L 520 250 L 520 284" />
+  <text class="label-gray" x="650" y="242">contract events</text>
+
+  <!-- Indexer -> order store -->
+  <line class="line" x1="580" y1="338" x2="674" y2="338" />
+  <text class="label-gray" x="590" y="328">signed webhook</text>
+
+  <!-- Order store -> web -->
+  <path class="line" d="M 676 360 L 300 360 L 300 216" />
+  <text class="label-gray" x="360" y="352">order state read by /orders</text>
+
+  <text class="caption" x="24" y="420">Deployed testnet escrow: CBBWLHEI3HUBZOVHCKSYGARLRGZYQ4VZCHYBYAIQN2A727J3COI7LMOQ</text>
+</svg>

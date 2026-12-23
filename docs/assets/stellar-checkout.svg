@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-label="Stellar checkout wallet flow: connect wallet, build transaction, sign in wallet, submit to Soroban, indexer updates order">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a" />
+    </marker>
+    <style>
+      .bg { fill: #ffffff; }
+      .card { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; rx: 10; }
+      .card-accent { fill: #eef6ff; stroke: #54aeff; stroke-width: 1.5; rx: 10; }
+      .step { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.5; rx: 10; }
+      .num { fill: #0969da; font: 700 12px Segoe UI, Helvetica, Arial, sans-serif; }
+      .title { fill: #1f2328; font: 600 14px Segoe UI, Helvetica, Arial, sans-serif; }
+      .sub { fill: #57606a; font: 12px Segoe UI, Helvetica, Arial, sans-serif; }
+      .label { fill: #57606a; font: 11px Segoe UI, Helvetica, Arial, sans-serif; }
+      .line { stroke: #57606a; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+      .caption { fill: #57606a; font: 12px Segoe UI, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect class="bg" width="960" height="360" rx="12" />
+
+  <text class="title" x="24" y="34">Stellar checkout — wallet flow</text>
+  <text class="caption" x="24" y="54">Browser wallet signs every transaction; keys never reach the server.</text>
+
+  <!-- Step 1 -->
+  <rect class="step" x="24" y="80" width="160" height="96" />
+  <text class="num" x="40" y="104">1</text>
+  <text class="title" x="40" y="126">Connect wallet</text>
+  <text class="sub" x="40" y="146">Freighter /</text>
+  <text class="sub" x="40" y="162">Stellar Wallets Kit</text>
+
+  <!-- Step 2 -->
+  <rect class="step" x="214" y="80" width="160" height="96" />
+  <text class="num" x="230" y="104">2</text>
+  <text class="title" x="230" y="126">Build tx</text>
+  <text class="sub" x="230" y="146">POST /api/payments/</text>
+  <text class="sub" x="230" y="162">stellar → unsigned XDR</text>
+
+  <!-- Step 3 -->
+  <rect class="card-accent" x="404" y="80" width="160" height="96" />
+  <text class="num" x="420" y="104">3</text>
+  <text class="title" x="420" y="126">Sign in wallet</text>
+  <text class="sub" x="420" y="146">Buyer authorizes</text>
+  <text class="sub" x="420" y="162">create + fund</text>
+
+  <!-- Step 4 -->
+  <rect class="step" x="594" y="80" width="160" height="96" />
+  <text class="num" x="610" y="104">4</text>
+  <text class="title" x="610" y="126">Submit tx</text>
+  <text class="sub" x="610" y="146">POST /api/payments/</text>
+  <text class="sub" x="610" y="162">stellar/submit</text>
+
+  <!-- Step 5 -->
+  <rect class="step" x="784" y="80" width="152" height="96" />
+  <text class="num" x="800" y="104">5</text>
+  <text class="title" x="800" y="126">Escrow funded</text>
+  <text class="sub" x="800" y="146">Soroban emits</text>
+  <text class="sub" x="800" y="162">funded event</text>
+
+  <line class="line" x1="184" y1="128" x2="212" y2="128" />
+  <line class="line" x1="374" y1="128" x2="402" y2="128" />
+  <line class="line" x1="564" y1="128" x2="592" y2="128" />
+  <line class="line" x1="754" y1="128" x2="782" y2="128" />
+
+  <!-- Settlement row -->
+  <rect class="card" x="24" y="216" width="912" height="112" />
+  <text class="title" x="44" y="244">On-chain settlement</text>
+
+  <rect class="step" x="44" y="258" width="200" height="52" />
+  <text class="title" x="60" y="280">contracts/escrow</text>
+  <text class="sub" x="60" y="298">create · fund · release · refund</text>
+
+  <line class="line" x1="244" y1="284" x2="318" y2="284" />
+  <text class="label" x="254" y="274">events</text>
+
+  <rect class="step" x="320" y="258" width="200" height="52" />
+  <text class="title" x="336" y="280">apps/indexer</text>
+  <text class="sub" x="336" y="298">decode + sign HMAC webhook</text>
+
+  <line class="line" x1="520" y1="284" x2="594" y2="284" />
+  <text class="label" x="530" y="274">POST /api/orders</text>
+
+  <rect class="step" x="596" y="258" width="320" height="52" />
+  <text class="title" x="612" y="280">Order store → /orders dashboard</text>
+  <text class="sub" x="612" y="298">Buyer requests release · seller requests refund</text>
+
+  <text class="caption" x="24" y="346">Schematic illustration of the implemented flow — see docs/stellar.md for the full walkthrough.</text>
+</svg>
