@@ -37,6 +37,20 @@ a Soroban escrow contract on Stellar, wired together in a Turborepo + pnpm works
 - End-to-end escrow flow (`create -> fund -> release`): `STELLAR_SMOKE_TEST=1 pnpm --filter @repo/stellar smoke:escrow`
 - Storefront locally: `pnpm dev` then open http://localhost:3000
 
+## Stellar checkout
+
+Buyers pay through a browser wallet, which signs a Soroban escrow transaction; the
+indexer then feeds the on-chain events back into the storefront's order view.
+
+![Stellar checkout wallet flow](docs/assets/stellar-checkout.svg)
+
+![Stellar settlement architecture](docs/assets/stellar-architecture.svg)
+
+- Wallet flow, SAC setup, and deployment: [docs/stellar.md](docs/stellar.md)
+- Live testnet contract:
+  [`CBBWLHEI3HUBZOVHCKSYGARLRGZYQ4VZCHYBYAIQN2A727J3COI7LMOQ`](https://stellar.expert/explorer/testnet/contract/CBBWLHEI3HUBZOVHCKSYGARLRGZYQ4VZCHYBYAIQN2A727J3COI7LMOQ)
+- Run the end-to-end flow: `STELLAR_SMOKE_TEST=1 pnpm --filter @repo/stellar smoke:escrow`
+
 ## Layout
 
 ```
