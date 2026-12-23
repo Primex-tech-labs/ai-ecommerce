@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Storefront screenshot preview">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; }
+      .ink { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #475569; font-family: Arial, Helvetica, sans-serif; }
+      .badge { fill: #e0f2fe; }
+      .badge-text { fill: #0369a1; font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; }
+      .btn { fill: #2563eb; }
+      .btn-text { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; }
+      .thumb { fill: #f1f5f9; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#ffffff"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="40" y="39" class="ink" font-size="20" font-weight="bold">AI Commerce Framework</text>
+  <text x="808" y="38" class="muted" font-size="14">Orders</text>
+  <text x="882" y="38" class="muted" font-size="14">Cart (0)</text>
+  <text x="972" y="38" class="muted" font-size="14">Sign in</text>
+  <rect x="1050" y="17" width="110" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="1074" y="37" class="ink" font-size="13" font-weight="bold">Connect wallet</text>
+
+  <text x="40" y="118" class="ink" font-size="28" font-weight="bold">AI-assisted storefront</text>
+  <text x="40" y="146" class="muted" font-size="15">Discover products with an assistant that knows the catalog.</text>
+
+  <!-- Product cards -->
+  <g>
+    <rect class="card" x="40" y="176" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="54" y="190" width="204" height="104" rx="10"/>
+    <rect class="badge" x="54" y="306" width="66" height="20" rx="10"/><text x="64" y="320" class="badge-text">smart-home</text>
+    <rect class="badge" x="126" y="306" width="26" height="20" rx="10"/><text x="136" y="320" class="badge-text">ai</text>
+    <text x="54" y="350" class="ink" font-size="14" font-weight="bold">Nebula AI Robot Vacuum</text>
+    <text x="54" y="370" class="muted" font-size="11">Self-navigating vacuum with on-device vision.</text>
+    <text x="54" y="388" class="ink" font-size="15" font-weight="bold">$399</text>
+    <rect class="btn" x="174" y="366" width="84" height="30" rx="8"/><text x="190" y="386" class="btn-text">Add to cart</text>
+  </g>
+  <g>
+    <rect class="card" x="292" y="176" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="306" y="190" width="204" height="104" rx="10"/>
+    <rect class="badge" x="306" y="306" width="66" height="20" rx="10"/><text x="316" y="320" class="badge-text">smart-home</text>
+    <rect class="badge" x="378" y="306" width="58" height="20" rx="10"/><text x="388" y="320" class="badge-text">display</text>
+    <text x="306" y="350" class="ink" font-size="14" font-weight="bold">Lumen Smart Display</text>
+    <text x="306" y="370" class="muted" font-size="11">Countertop display with a shopping assistant.</text>
+    <text x="306" y="388" class="ink" font-size="15" font-weight="bold">$149</text>
+    <rect class="btn" x="426" y="366" width="84" height="30" rx="8"/><text x="442" y="386" class="btn-text">Add to cart</text>
+  </g>
+  <g>
+    <rect class="card" x="544" y="176" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="558" y="190" width="204" height="104" rx="10"/>
+    <rect class="badge" x="558" y="306" width="44" height="20" rx="10"/><text x="568" y="320" class="badge-text">audio</text>
+    <rect class="badge" x="608" y="306" width="26" height="20" rx="10"/><text x="618" y="320" class="badge-text">ai</text>
+    <rect class="badge" x="640" y="306" width="48" height="20" rx="10"/><text x="650" y="320" class="badge-text">travel</text>
+    <text x="558" y="350" class="ink" font-size="14" font-weight="bold">Sonic AI Headphones</text>
+    <text x="558" y="370" class="muted" font-size="11">Adaptive noise cancelling with translation.</text>
+    <text x="558" y="388" class="ink" font-size="15" font-weight="bold">$279</text>
+    <rect class="btn" x="678" y="366" width="84" height="30" rx="8"/><text x="694" y="386" class="btn-text">Add to cart</text>
+  </g>
+  <g>
+    <rect class="card" x="40" y="418" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="54" y="432" width="204" height="104" rx="10"/>
+    <rect class="badge" x="54" y="548" width="66" height="20" rx="10"/><text x="64" y="562" class="badge-text">smart-home</text>
+    <rect class="badge" x="126" y="548" width="54" height="20" rx="10"/><text x="136" y="562" class="badge-text">lighting</text>
+    <text x="54" y="592" class="ink" font-size="14" font-weight="bold">Aurora Smart Lamp</text>
+    <text x="54" y="612" class="muted" font-size="11">Circadian bedside light for better sleep.</text>
+    <text x="54" y="630" class="ink" font-size="15" font-weight="bold">$89</text>
+    <rect class="btn" x="174" y="608" width="84" height="30" rx="8"/><text x="190" y="628" class="btn-text">Add to cart</text>
+  </g>
+  <g>
+    <rect class="card" x="292" y="418" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="306" y="432" width="204" height="104" rx="10"/>
+    <rect class="badge" x="306" y="548" width="70" height="20" rx="10"/><text x="316" y="562" class="badge-text">wearables</text>
+    <rect class="badge" x="382" y="548" width="50" height="20" rx="10"/><text x="392" y="562" class="badge-text">fitness</text>
+    <text x="306" y="592" class="ink" font-size="14" font-weight="bold">Atlas Fitness Band</text>
+    <text x="306" y="612" class="muted" font-size="11">Heart-rate coaching and sleep insights.</text>
+    <text x="306" y="630" class="ink" font-size="15" font-weight="bold">$79</text>
+    <rect class="btn" x="426" y="608" width="84" height="30" rx="8"/><text x="442" y="628" class="btn-text">Add to cart</text>
+  </g>
+  <g>
+    <rect class="card" x="544" y="418" width="232" height="222" rx="14"/>
+    <rect class="thumb" x="558" y="432" width="204" height="104" rx="10"/>
+    <rect class="badge" x="558" y="548" width="52" height="20" rx="10"/><text x="568" y="562" class="badge-text">kitchen</text>
+    <rect class="badge" x="616" y="548" width="46" height="20" rx="10"/><text x="626" y="562" class="badge-text">coffee</text>
+    <text x="558" y="592" class="ink" font-size="14" font-weight="bold">Pulse Smart Kettle</text>
+    <text x="558" y="612" class="muted" font-size="11">Variable-temperature presets from your app.</text>
+    <text x="558" y="630" class="ink" font-size="15" font-weight="bold">$69</text>
+    <rect class="btn" x="678" y="608" width="84" height="30" rx="8"/><text x="694" y="628" class="btn-text">Add to cart</text>
+  </g>
+
+  <!-- Assistant panel -->
+  <rect class="card" x="812" y="100" width="348" height="540" rx="16"/>
+  <text x="836" y="136" class="ink" font-size="18" font-weight="bold">Shopping assistant</text>
+  <text x="836" y="158" class="muted" font-size="12">Ask about products, budgets, or gifts.</text>
+  <rect x="836" y="176" width="250" height="54" rx="12" fill="#eff6ff"/>
+  <text x="850" y="200" class="ink" font-size="13">Here are some options under $200:</text>
+  <text x="850" y="218" class="muted" font-size="12">Lumen Smart Display from $149</text>
+  <rect x="982" y="244" width="154" height="44" rx="12" fill="#2563eb"/>
+  <text x="998" y="264" font-size="12" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">Find a gift under</text>
+  <text x="998" y="280" font-size="12" font-family="Arial, Helvetica, sans-serif" fill="#ffffff">$200 for a home cook</text>
+  <rect x="836" y="302" width="250" height="86" rx="12" fill="#eff6ff"/>
+  <text x="850" y="326" class="ink" font-size="13">Great pick for a home cook:</text>
+  <text x="850" y="346" class="muted" font-size="12">Pulse Smart Kettle - $69</text>
+  <text x="850" y="364" class="muted" font-size="12">Aurora Smart Lamp - $89</text>
+  <rect x="836" y="590" width="220" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="850" y="612" class="muted" font-size="12">Ask the assistant...</text>
+  <rect class="btn" x="1066" y="590" width="70" height="34" rx="8"/><text x="1084" y="612" class="btn-text">Send</text>
+  <text x="836" y="412" class="muted" font-size="11">Quick prompts</text>
+  <rect class="badge" x="836" y="424" width="108" height="26" rx="13"/><text x="850" y="441" class="badge-text">gift under $200</text>
+  <rect class="badge" x="952" y="424" width="96" height="26" rx="13"/><text x="966" y="441" class="badge-text">smart home</text>
+</svg>

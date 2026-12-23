@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cart page screenshot preview">
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .card { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1.5; }
+      .ink { fill: #0f172a; font-family: Arial, Helvetica, sans-serif; }
+      .muted { fill: #475569; font-family: Arial, Helvetica, sans-serif; }
+      .btn { fill: #2563eb; }
+      .btn-text { fill: #ffffff; font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; }
+      .ghost { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .thumb { fill: #f1f5f9; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="675"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#ffffff"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="40" y="39" class="ink" font-size="20" font-weight="bold">AI Commerce Framework</text>
+  <text x="808" y="38" class="muted" font-size="14">Orders</text>
+  <text x="882" y="38" class="ink" font-size="14" font-weight="bold">Cart (2)</text>
+  <text x="972" y="38" class="muted" font-size="14">Sign in</text>
+  <rect x="1050" y="17" width="110" height="30" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="1074" y="37" class="ink" font-size="13" font-weight="bold">Connect wallet</text>
+
+  <text x="40" y="122" class="ink" font-size="28" font-weight="bold">Your cart</text>
+  <text x="40" y="150" class="muted" font-size="15">Review items before checkout.</text>
+
+  <rect class="card" x="40" y="184" width="760" height="330" rx="16"/>
+  <g>
+    <rect class="thumb" x="64" y="212" width="96" height="96" rx="12"/>
+    <text x="182" y="240" class="ink" font-size="16" font-weight="bold">Nebula AI Robot Vacuum</text>
+    <text x="182" y="264" class="muted" font-size="13">Standard - graphite</text>
+    <text x="182" y="296" class="ink" font-size="15" font-weight="bold">$399</text>
+    <rect class="ghost" x="404" y="250" width="108" height="36" rx="8"/>
+    <text x="420" y="274" class="ink" font-size="13">Qty</text>
+    <text x="486" y="274" class="ink" font-size="14" font-weight="bold">2</text>
+    <rect class="ghost" x="710" y="250" width="72" height="36" rx="8"/>
+    <text x="726" y="274" class="ink" font-size="13">Remove</text>
+  </g>
+  <line x1="64" y1="334" x2="776" y2="334" stroke="#e2e8f0"/>
+  <g>
+    <rect class="thumb" x="64" y="358" width="96" height="96" rx="12"/>
+    <text x="182" y="386" class="ink" font-size="16" font-weight="bold">Sonic AI Headphones</text>
+    <text x="182" y="410" class="muted" font-size="13">Midnight - black</text>
+    <text x="182" y="442" class="ink" font-size="15" font-weight="bold">$279</text>
+    <rect class="ghost" x="404" y="396" width="108" height="36" rx="8"/>
+    <text x="420" y="420" class="ink" font-size="13">Qty</text>
+    <text x="486" y="420" class="ink" font-size="14" font-weight="bold">1</text>
+    <rect class="ghost" x="710" y="396" width="72" height="36" rx="8"/>
+    <text x="726" y="420" class="ink" font-size="13">Remove</text>
+  </g>
+
+  <rect class="card" x="828" y="184" width="332" height="330" rx="16"/>
+  <text x="856" y="224" class="ink" font-size="18" font-weight="bold">Order summary</text>
+  <text x="856" y="268" class="muted" font-size="14">Subtotal (3 items)</text>
+  <text x="1110" y="268" class="ink" font-size="14" font-weight="bold" text-anchor="end">$1,077</text>
+  <text x="856" y="302" class="muted" font-size="14">Settlement</text>
+  <text x="1110" y="302" class="ink" font-size="14" font-weight="bold" text-anchor="end">Stellar USD</text>
+  <line x1="856" y1="330" x2="1132" y2="330" stroke="#e2e8f0"/>
+  <text x="856" y="368" class="ink" font-size="16" font-weight="bold">Total</text>
+  <text x="1110" y="368" class="ink" font-size="18" font-weight="bold" text-anchor="end">$1,077</text>
+  <rect class="btn" x="856" y="412" width="276" height="46" rx="10"/>
+  <text x="944" y="441" class="btn-text" font-size="14">Checkout</text>
+  <text x="856" y="488" class="muted" font-size="12">Totals use integer arithmetic; settlement is in integer stroops on-chain.</text>
+</svg>

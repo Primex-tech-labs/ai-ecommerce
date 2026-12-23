@@ -1,0 +1,170 @@
+{
+  "description": "Demo catalog seed data for the AI Commerce Framework storefront. Prices are integer major units of the configured Stellar settlement asset (see docs/financial.md).",
+  "products": [
+    {
+      "id": "p-nebula",
+      "slug": "nebula-ai-robot-vacuum",
+      "name": "Nebula AI Robot Vacuum",
+      "description": "Self-navigating vacuum with on-device vision and an assistant that schedules cleaning around your day.",
+      "images": ["/products/nebula-1.svg"],
+      "tags": ["smart-home", "ai", "cleaning"],
+      "rating": 4.7,
+      "variants": [
+        {
+          "id": "v-base",
+          "productId": "p-nebula",
+          "sku": "p-nebula-v-base",
+          "name": "Standard",
+          "price": { "amount": 399, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "graphite" }
+        },
+        {
+          "id": "v-pro",
+          "productId": "p-nebula",
+          "sku": "p-nebula-v-pro",
+          "name": "Pro + Auto-Empty Dock",
+          "price": { "amount": 649, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "graphite" }
+        }
+      ]
+    },
+    {
+      "id": "p-lumen",
+      "slug": "lumen-smart-display",
+      "name": "Lumen Smart Display",
+      "description": "A countertop display with a conversational shopping and recipe assistant built in.",
+      "images": ["/products/lumen-1.svg"],
+      "tags": ["smart-home", "display", "assistant"],
+      "rating": 4.4,
+      "variants": [
+        {
+          "id": "v-8",
+          "productId": "p-lumen",
+          "sku": "p-lumen-v-8",
+          "name": "8 inch",
+          "price": { "amount": 149, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "size": "8in" }
+        },
+        {
+          "id": "v-10",
+          "productId": "p-lumen",
+          "sku": "p-lumen-v-10",
+          "name": "10 inch",
+          "price": { "amount": 199, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "size": "10in" }
+        }
+      ]
+    },
+    {
+      "id": "p-sonic",
+      "slug": "sonic-ai-headphones",
+      "name": "Sonic AI Headphones",
+      "description": "Adaptive noise cancelling headphones with real-time translation and voice assistant.",
+      "images": ["/products/sonic-1.svg"],
+      "tags": ["audio", "ai", "travel"],
+      "rating": 4.8,
+      "variants": [
+        {
+          "id": "v-black",
+          "productId": "p-sonic",
+          "sku": "p-sonic-v-black",
+          "name": "Midnight",
+          "price": { "amount": 279, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "black" }
+        },
+        {
+          "id": "v-white",
+          "productId": "p-sonic",
+          "sku": "p-sonic-v-white",
+          "name": "Cloud",
+          "price": { "amount": 279, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "white" }
+        }
+      ]
+    },
+    {
+      "id": "p-aurora",
+      "slug": "aurora-smart-lamp",
+      "name": "Aurora Smart Lamp",
+      "description": "Circadian bedside lamp that adapts warmth to your sleep schedule and wakes you with a sunrise.",
+      "images": ["/products/aurora-1.svg"],
+      "tags": ["smart-home", "lighting", "wellness"],
+      "rating": 4.5,
+      "variants": [
+        {
+          "id": "v-mini",
+          "productId": "p-aurora",
+          "sku": "p-aurora-v-mini",
+          "name": "Mini",
+          "price": { "amount": 89, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "sand" }
+        },
+        {
+          "id": "v-studio",
+          "productId": "p-aurora",
+          "sku": "p-aurora-v-studio",
+          "name": "Studio",
+          "price": { "amount": 139, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "color": "slate" }
+        }
+      ]
+    },
+    {
+      "id": "p-atlas",
+      "slug": "atlas-fitness-band",
+      "name": "Atlas Fitness Band",
+      "description": "Lightweight tracker with heart-rate coaching, sleep insights, and a week-long battery.",
+      "images": ["/products/atlas-1.svg"],
+      "tags": ["wearables", "fitness", "health"],
+      "rating": 4.3,
+      "variants": [
+        {
+          "id": "v-small",
+          "productId": "p-atlas",
+          "sku": "p-atlas-v-small",
+          "name": "Small",
+          "price": { "amount": 79, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "band": "s/m" }
+        },
+        {
+          "id": "v-large",
+          "productId": "p-atlas",
+          "sku": "p-atlas-v-large",
+          "name": "Large",
+          "price": { "amount": 79, "currency": "USD" },
+          "inStock": false,
+          "attributes": { "band": "l/xl" }
+        }
+      ]
+    },
+    {
+      "id": "p-pulse",
+      "slug": "pulse-smart-kettle",
+      "name": "Pulse Smart Kettle",
+      "description": "Variable-temperature kettle with app presets for pour-over coffee, tea, and baby formula.",
+      "images": ["/products/pulse-1.svg"],
+      "tags": ["kitchen", "smart-home", "coffee"],
+      "rating": 4.6,
+      "variants": [
+        {
+          "id": "v-1l",
+          "productId": "p-pulse",
+          "sku": "p-pulse-v-1l",
+          "name": "1 L",
+          "price": { "amount": 69, "currency": "USD" },
+          "inStock": true,
+          "attributes": { "capacity": "1l" }
+        }
+      ]
+    }
+  ]
+}
