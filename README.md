@@ -37,6 +37,23 @@ a Soroban escrow contract on Stellar, wired together in a Turborepo + pnpm works
 - End-to-end escrow flow (`create -> fund -> release`): `STELLAR_SMOKE_TEST=1 pnpm --filter @repo/stellar smoke:escrow`
 - Storefront locally: `pnpm dev` then open http://localhost:3000
 
+## What it looks like
+
+Static previews of the main storefront flows (generated from the app's layout and colors):
+
+| Storefront | AI shopping assistant |
+| --- | --- |
+| ![Storefront with product catalog and assistant panel](docs/demo/screenshots/storefront.svg) | ![AI shopping assistant conversation](docs/demo/screenshots/assistant.svg) |
+
+| Cart | Checkout |
+| --- | --- |
+| ![Shopping cart with line items and order summary](docs/demo/screenshots/cart.svg) | ![Checkout with Stellar escrow and demo order options](docs/demo/screenshots/checkout.svg) |
+
+The demo seed catalog lives in [`docs/demo/catalog.json`](docs/demo/catalog.json). It
+contains six products with varied tags, ratings, prices, and variants, and follows the
+same shape as `seedProducts` in `@repo/commerce-core` so it can be loaded into the
+`InMemoryCatalog` or used as a starting point for your own catalog.
+
 ## Layout
 
 ```
